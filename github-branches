@@ -1,0 +1,6 @@
+$ git branch -avv
+  bug-fix-typo                753746c [origin/bug-fix-typo] Fix simple interest formula typo
+* main                        753746c [origin/main: ahead 1] Fix simple interest formula typo
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 753746c Fix simple interest formula typo
+  remotes/origin/main         ad95b0a Create close_pr.yml
